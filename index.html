@@ -521,7 +521,7 @@
   <span>
     <a href="./sample-fax-order.pdf" target="_blank" rel="noopener">FAX注文書見本PDF</a>
     <a href="./sample-kitchen-prep.pdf" target="_blank" rel="noopener">仕込み表見本PDF</a>
-    <a href="https://anshinyoyaku.booth.pm/" target="_blank" rel="noopener" id="boothCtaLink">製品版をBOOTHで見る（買い切り ¥1,980）</a>
+    <a href="https://anshinyoyaku.booth.pm/items/9605523" target="_blank" rel="noopener" id="boothCtaLink">製品版をBOOTHで見る（買い切り ¥1,980）</a>
   </span>
 </div>
 <div class="app-shell">
@@ -1037,7 +1037,7 @@ renderAll();
       <a href="https://hxiuying960-eng.github.io/izakaya-prep-order-20261230/" target="_blank" rel="noopener">⑤ 飲食店 仕込み・FAX/LINE発注</a>
       <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/ryoshuku-pop/" target="_blank" rel="noopener">⑥ 宿の案内札3枚組</a>
       <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/minpaku-check/" target="_blank" rel="noopener">⑦ 民泊 定期報告4項目の検算帳</a>
-      <a href="https://hxiuying960-eng.github.io/taxfree-refund-kit-20261228/" target="_blank" rel="noopener">⑧ 2026新制 免税リファンド店頭POP</a>
+      <a href="https://hxiuying960-eng.github.io/taxfree-refund-kit-20261228/" target="_blank" rel="noopener">⑧ 2026新制度 免税リファンド店頭POP</a>
     </div>
   </div>
 </aside>
@@ -1077,7 +1077,7 @@ renderAll();
       <p>製品版（完全オフラインZIP）では、<strong>A4実寸印刷・PDF保存・バックアップ書き出しを制限なし</strong>でずっとお使いいただけます（月額料金0円・ネット不要）。</p>
       <p style="font-size:12.5px;color:#57524A;">※BOOTHでのご購入・ダウンロードには pixiv アカウント（無料）が必要です。ダウンロード後のツール本体は登録不要・オフラインで動作します。</p>
       <div class="iz-lock-btns">
-        <a class="primary" href="https://anshinyoyaku.booth.pm/" target="_blank" rel="noopener">BOOTHで製品版を見る（¥1,980）</a>
+        <a class="primary" href="https://anshinyoyaku.booth.pm/items/9605523" target="_blank" rel="noopener">BOOTHで製品版を見る（¥1,980）</a>
         <a href="./sample-fax-order.pdf" target="_blank" rel="noopener">出力見本PDFを見る</a>
         <button type="button" onclick="document.getElementById('izUpgradeModal').classList.remove('is-open')">お試し画面に戻る</button>
       </div>
@@ -1100,7 +1100,7 @@ renderAll();
         var btn = e.target && e.target.closest ? e.target.closest('button[onclick]') : null;
         if (!btn) return;
         var oc = btn.getAttribute('onclick') || '';
-        if (/printPrepSheet|printAllFax|exportJSON/.test(oc)) {
+        if (/printPrepSheet|printAllFax|printSingleFax|exportJSON/.test(oc)) {
           e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation();
           openLock('A4 FAX注文書・厨房仕込み表の実寸印刷およびJSONバックアップ保存は、製品版（買い切り ¥1,980）でご利用いただけます。');
         }
