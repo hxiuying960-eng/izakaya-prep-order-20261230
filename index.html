@@ -431,6 +431,51 @@
   }
   .trial-strip a { color: #F5E6C8; text-decoration: underline; margin-left: 10px; }
   @media print { .trial-strip { display: none !important; } }
+
+  /* 同系列実務道具 相互リンクフッター（印刷時非表示） */
+  .series-crosslink {
+    background: #F4F1EA;
+    border-top: 1px solid #D8D2C5;
+    color: #2B2824;
+    padding: 18px 20px 24px;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    font-size: 12.5px;
+    line-height: 1.7;
+  }
+  .series-crosslink-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .series-crosslink-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .series-crosslink-title {
+    font-weight: 700;
+    color: #1F2421;
+    font-size: 13px;
+  }
+  .series-crosslink-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+  .series-crosslink a {
+    color: #1D3557;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .series-crosslink a:hover {
+    color: #A64B33;
+  }
+  @media print {
+    .series-crosslink { display: none !important; }
+  }
+
 </style>
   <!-- Google tag (gtag.js) - Online Trial Demo Only -->
   <script id="ga4-demo-tag" async src="https://www.googletagmanager.com/gtag/js?id=G-3YSLPQP97S"></script>
@@ -958,5 +1003,25 @@ function renderAll() {
 initInputs();
 renderAll();
 </script>
+
+<aside class="series-crosslink no-print" id="seriesCrosslink" aria-label="同シリーズの実務道具一覧">
+  <div class="series-crosslink-inner">
+    <div class="series-crosslink-head">
+      <span class="series-crosslink-title">安心予約サポート｜同シリーズの買い切り実務道具（無料お試し・各 ¥1,980）</span>
+      <span><a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/" target="_blank" rel="noopener"><strong>→ 全8ツール無料お試し総目録を見る</strong></a>　｜　<a href="https://anshinyoyaku.booth.pm/" target="_blank" rel="noopener">BOOTHショップ一覧</a></span>
+    </div>
+    <div class="series-crosslink-links">
+      <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/koji-daicho/" target="_blank" rel="noopener">① A4工事写真台帳（3枚組）</a>
+      <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/invoice-check/" target="_blank" rel="noopener">② インボイス登録番号CSV照合</a>
+      <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/tenpo-kotoba/" target="_blank" rel="noopener">③ 飲食店 原価試算＆価格改定案内</a>
+      <a href="https://hxiuying960-eng.github.io/taikyo-seisan-factsheet-20270102/" target="_blank" rel="noopener">④ 退去精算・立ち会い確定事実シート</a>
+      <a href="https://hxiuying960-eng.github.io/izakaya-prep-order-20261230/" target="_blank" rel="noopener">⑤ 飲食店 仕込み・FAX/LINE発注</a>
+      <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/ryoshuku-pop/" target="_blank" rel="noopener">⑥ 宿の案内札3枚組</a>
+      <a href="https://hxiuying960-eng.github.io/anshinyoyaku-demo/minpaku-check/" target="_blank" rel="noopener">⑦ 民泊 定期報告4項目の検算帳</a>
+      <a href="https://hxiuying960-eng.github.io/taxfree-refund-kit-20261228/" target="_blank" rel="noopener">⑧ 2026新制 免税リファンド店頭POP</a>
+    </div>
+  </div>
+</aside>
+
 </body>
 </html>
